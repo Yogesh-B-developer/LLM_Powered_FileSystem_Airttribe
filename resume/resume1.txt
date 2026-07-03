@@ -1,0 +1,14 @@
+John Doe
+
+Python Developer
+
+Skills
+Python
+Java
+Spring Boot
+AWS
+Docker
+
+Experience
+
+Software Engineer with 3 years of experience in backend development.
